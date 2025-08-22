@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(copy \"C:\\Projects\\PAD_ManualMaker\\shared\\types\\codeAnalysis.ts\" \"C:\\Projects\\PAD_ManualMaker\\backend\\src\\types\\codeAnalysis.ts\")",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)",
+      "Bash(node:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
