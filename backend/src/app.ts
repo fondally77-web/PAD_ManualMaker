@@ -7,7 +7,7 @@ import { errorHandler, notFoundHandler } from './middleware/errorMiddleware';
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 3003;
 
 app.use(cors({
   origin: process.env.FRONTEND_URL || 'http://localhost:3000',

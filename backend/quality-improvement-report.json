@@ -1,0 +1,123 @@
+{
+  "timestamp": "2025-08-22T05:16:15.586Z",
+  "comparisonResult": {
+    "beforeScore": 52.4,
+    "afterScore": 78.46666666666667,
+    "improvement": 26.06666666666667,
+    "improvementRate": 49.74554707379136,
+    "qualityLevel": "good"
+  },
+  "beforeImprovementResults": {
+    "totalCases": 29,
+    "aiEnhancements": [
+      {
+        "row": 2,
+        "original": "Edge起動処理",
+        "suggested": "ループ処理実行",
+        "confidence": 0.8316,
+        "issue": "完全に異なる機能に変換"
+      },
+      {
+        "row": 5,
+        "original": "ボタンクリック処理",
+        "suggested": "コード実行",
+        "confidence": 0.6468,
+        "issue": "具体性の大幅な低下"
+      },
+      {
+        "row": 6,
+        "original": "リンククリック処理",
+        "suggested": "コード実行",
+        "confidence": 0.6468,
+        "issue": "汎用語への劣化"
+      },
+      {
+        "row": 8,
+        "original": "ユーザー名入力処理",
+        "suggested": "コード実行",
+        "confidence": 0.6468,
+        "issue": "業務用語から汎用語への劣化"
+      },
+      {
+        "row": 9,
+        "original": "パスワード入力処理",
+        "suggested": "ユーザー認証",
+        "confidence": 0.792,
+        "issue": "適切な改善例"
+      },
+      {
+        "row": 21,
+        "original": "売上金額計算処理",
+        "suggested": "コード実行",
+        "confidence": 0.6468,
+        "issue": "業務用語から汎用語への劣化"
+      },
+      {
+        "row": 23,
+        "original": "顧客データ抽出処理",
+        "suggested": "コード実行",
+        "confidence": 0.6468,
+        "issue": "業務用語から汎用語への劣化"
+      }
+    ]
+  },
+  "afterImprovementResults": {
+    "totalCases": 6,
+    "aiEnhancements": [
+      {
+        "row": 1,
+        "original": "Edge起動処理",
+        "suggested": "Edgeブラウザ起動",
+        "confidence": 0.9,
+        "quality": 1,
+        "similarity": 0.8
+      },
+      {
+        "row": 2,
+        "original": "ボタンクリック処理",
+        "suggested": "要素クリック",
+        "confidence": 0.9,
+        "quality": 0.8,
+        "similarity": 0.44
+      },
+      {
+        "row": 3,
+        "original": "ユーザー名入力処理",
+        "suggested": "テキストフィールド入力",
+        "confidence": 0.9,
+        "quality": 1,
+        "similarity": 0.3
+      },
+      {
+        "row": 4,
+        "original": "パスワード入力処理",
+        "suggested": "テキストフィールド入力",
+        "confidence": 0.9,
+        "quality": 1,
+        "similarity": 0.46
+      },
+      {
+        "row": 5,
+        "original": "売上金額計算処理",
+        "suggested": "計算処理",
+        "confidence": 0.9,
+        "quality": 0.8,
+        "similarity": 0.5
+      },
+      {
+        "row": 6,
+        "original": "顧客データ抽出処理",
+        "suggested": "Webページデータ抽出",
+        "confidence": 0.9,
+        "quality": 0.9,
+        "similarity": 0.46
+      }
+    ]
+  },
+  "summary": {
+    "totalImprovement": 26.06666666666667,
+    "improvementRate": 49.74554707379136,
+    "qualityLevel": "good",
+    "readyForProduction": true
+  }
+}

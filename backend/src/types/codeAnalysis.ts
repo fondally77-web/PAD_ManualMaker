@@ -36,7 +36,30 @@ export interface ProcessingResult {
   success: boolean;
   fileInfo?: ExcelFileInfo;
   validationResult?: ValidationResult;
+  aiEnhancements?: AIEnhancementResult[];
   errorMessage?: string;
+}
+
+export interface AIEnhancementRequest {
+  row: number;
+  originalDescription: string;
+  code: string;
+  context: {
+    level: number;
+    processName: string;
+    step: number;
+    analysisMethod?: string;
+  };
+}
+
+export interface AIEnhancementResult {
+  row: number;
+  originalDescription: string;
+  suggestedDescription: string;
+  confidence: number;
+  alternatives: string[];
+  reasoning: string;
+  applied: boolean;
 }
 
 export const REQUIRED_COLUMNS = [

@@ -64,11 +64,14 @@ const cleanupTempFile = (req: any, res: any, next: any) => {
 };
 
 router.get('/status', analysisController.getAnalysisStatus);
+router.get('/ai/status', analysisController.getAIStatus);
 
 router.post('/upload', 
   upload.single('excelFile'),
   cleanupTempFile,
   analysisController.uploadAndAnalyze
 );
+
+router.post('/enhance', analysisController.enhanceDescriptions);
 
 export default router;

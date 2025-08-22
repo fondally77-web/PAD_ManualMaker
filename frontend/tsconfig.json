@@ -28,11 +28,10 @@
     "noImplicitOverride": true,
     "allowUnusedLabels": false,
     "allowUnreachableCode": false,
-    "exactOptionalPropertyTypes": true,
-    "typeRoots": ["./node_modules/@types", "../shared"]
+    "exactOptionalPropertyTypes": false,
+    "typeRoots": ["./node_modules/@types"]
   },
   "include": [
-    "src",
-    "../shared/types"
+    "src"
   ]
 }

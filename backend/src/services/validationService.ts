@@ -162,22 +162,44 @@ export class ValidationService {
       return;
     }
 
+    if (description.length < 5) {
+      errors.push({
+        row,
+        column: 'description',
+        value: description,
+        message: '説明は5文字以上である必要があります',
+        severity: 'error'
+      });
+      return;
+    }
+
+    if (description.length > 25) {
+      errors.push({
+        row,
+        column: 'description',
+        value: description,
+        message: '説明は25文字以内である必要があります（AI補完機能を利用してください）',
+        severity: 'error'
+      });
+      return;
+    }
+
     if (description.length < 10) {
       warnings.push({
         row,
         column: 'description',
         value: description,
-        message: '説明が短すぎます（10文字以上を推奨）',
+        message: '説明は10文字以上が推奨されます（理想: 10-20文字）',
         severity: 'warning'
       });
     }
 
-    if (description.length > 500) {
+    if (description.length > 20) {
       warnings.push({
         row,
         column: 'description',
         value: description,
-        message: '説明が500文字を超えています',
+        message: '説明は20文字以内が推奨されます（理想: 10-20文字）',
         severity: 'warning'
       });
     }
