@@ -30,6 +30,7 @@ import {
 } from '@mui/icons-material';
 import { ProcessingResult, ValidationError, CodeAnalysisRow } from '../../types/codeAnalysis';
 import AIEnhancement from '../AIEnhancement';
+import ManualGeneration from '../ManualGeneration';
 
 interface AnalysisResultProps {
   result: ProcessingResult;
@@ -204,6 +205,18 @@ const AnalysisResult: React.FC<AnalysisResultProps> = ({ result }) => {
       {result.aiEnhancements && result.aiEnhancements.length > 0 && (
         <AIEnhancement enhancements={result.aiEnhancements} />
       )}
+
+      {/* マニュアル生成 */}
+      <ManualGeneration 
+        analysisData={validationResult?.data ? result : null}
+        onManualGenerated={(success) => {
+          if (success) {
+            console.log('Manual generation completed successfully');
+          } else {
+            console.error('Manual generation failed');
+          }
+        }}
+      />
 
       {/* データ一覧 */}
       {validationResult?.data && validationResult.data.length > 0 && (

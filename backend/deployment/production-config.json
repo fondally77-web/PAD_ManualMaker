@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2025-08-22T23:36:28.452Z",
+  "qualityScore": 86.5,
+  "environment": "production",
+  "deployment": {
+    "ready": true,
+    "requirements": [
+      "PAD Desktop v2.23.0以降",
+      "Microsoft Edge (最新版)",
+      "Azure AD統合認証設定",
+      "Microsoft Teams通知設定"
+    ],
+    "networkRequirements": {
+      "ports": [
+        80,
+        443
+      ],
+      "domains": [
+        "portal.company-system.com",
+        "login.microsoftonline.com"
+      ],
+      "proxy": "enterprise-proxy-compatible"
+    }
+  }
+}

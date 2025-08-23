@@ -3,6 +3,7 @@ import multer from 'multer';
 import path from 'path';
 import fs from 'fs';
 import { AnalysisController } from '../controllers/analysisController';
+import { manualController } from '../controllers/manualController';
 import { FileUploadError } from '../utils/errorHandler';
 
 const router = Router();
@@ -73,5 +74,9 @@ router.post('/upload',
 );
 
 router.post('/enhance', analysisController.enhanceDescriptions);
+
+router.post('/generate-manual', manualController.generateManual);
+router.get('/manual-template', manualController.getManualTemplate);
+router.get('/manual-status/:analysisId', manualController.getManualStatus);
 
 export default router;
